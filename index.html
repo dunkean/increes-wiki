@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Incréés · Ouvrir le wiki</title>
+  <style id="accueil">
+    * { box-sizing:border-box }
+    body { margin:0; color:#193747; background:#f5f6f3; font:16px/1.5 system-ui,sans-serif }
+    main { min-height:100vh; min-height:100svh; display:grid; place-items:center; padding:24px }
+    form { width:min(100%,360px) }
+    header { text-align:center; margin-bottom:2.5rem }
+    svg { width:68px; color:#215952 }
+    h1 { font:normal 3.2rem Georgia,serif; margin:.6rem 0 }
+    small { color:#556470; letter-spacing:.14em; text-transform:uppercase; font-size:.72rem }
+    label { font-size:.92rem; font-weight:600 }
+    input,button { width:100%; min-height:50px; border-radius:7px; padding:.7rem 1rem; font:inherit }
+    input { border:1px solid #9aafab; margin:.45rem 0 .85rem }
+    button { background:#215952; color:white; border:0; cursor:pointer; font-weight:600 }
+    input:focus,button:focus-visible { outline:3px solid #83b9b2; outline-offset:2px }
+    button:disabled { opacity:.65 }
+    p { min-height:3em; font-size:.9rem; color:#556470; text-align:center }
+  </style>
+  <script defer src="ouvrir.js"></script>
+</head>
+<body>
+  <main>
+    <form>
+      <header>
+        <svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="currentColor">
+          <circle cx="40" cy="40" r="30"/><circle cx="40" cy="40" r="26"/>
+          <path d="M17 17 63 63M17 63 63 17"/>
+          <path d="M40 1 47 33 79 40 47 47 40 79 33 47 1 40 33 33Z" fill="#f5f6f3"/>
+          <path d="M40 1V79L33 47 47 33ZM1 40H79L47 47 33 33Z" fill="currentColor"/>
+        </svg>
+        <h1>Incréés</h1>
+        <small>Monde &amp; récit</small>
+      </header>
+      <label for="mot">Mot de passe</label>
+      <input type="password" id="mot" required autocomplete="current-password">
+      <button type="submit">Ouvrir le wiki</button>
+      <p role="status" aria-live="polite">Le contenu se déchiffre sur cet appareil.</p>
+    </form>
+  </main>
+</body>
+</html>
